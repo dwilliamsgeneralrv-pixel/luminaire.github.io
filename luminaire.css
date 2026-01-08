@@ -1,0 +1,9 @@
+@font-face {
+  font-family: "Luminaire";
+  src:
+    url("https://generalrv.com/fonts/Luminaire/Luminaire.woff2") format("woff2"),
+    url("https://generalrv.com/fonts/Luminaire/Luminaire.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: auto;
+}
